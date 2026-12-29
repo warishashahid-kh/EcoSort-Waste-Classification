@@ -1,0 +1,6 @@
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+scikit-image==0.25.2
+scikit-learn==1.6.1
+joblib==1.6.0
+pandas==2.2.3

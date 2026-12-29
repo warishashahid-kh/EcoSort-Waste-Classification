@@ -1,0 +1,38 @@
+{
+    "cardboard": {
+        "category": "Recyclable",
+        "description": "Cardboard packaging and boxes.",
+        "recommendation": "Keep clean and dry, flatten boxes and recycle where accepted.",
+        "bin": "Paper/Cardboard Recycling"
+    },
+    "glass": {
+        "category": "Potentially Recyclable",
+        "description": "Glass bottles and containers.",
+        "recommendation": "Empty containers and use an approved glass collection service. Handle broken glass separately and safely.",
+        "bin": "Glass Collection"
+    },
+    "metal": {
+        "category": "Potentially Recyclable",
+        "description": "Metal cans and metallic waste.",
+        "recommendation": "Empty and clean suitable metal items before recycling.",
+        "bin": "Metal Recycling"
+    },
+    "paper": {
+        "category": "Recyclable",
+        "description": "Paper sheets and paper products.",
+        "recommendation": "Keep paper clean and dry and recycle where accepted.",
+        "bin": "Paper Recycling"
+    },
+    "plastic": {
+        "category": "Conditionally Recyclable",
+        "description": "Plastic bottles and packaging.",
+        "recommendation": "Check the plastic type and local recycling rules. Empty and clean accepted containers.",
+        "bin": "Plastic Recycling"
+    },
+    "trash": {
+        "category": "General Waste",
+        "description": "Waste classified in the TrashNet trash category.",
+        "recommendation": "Check the actual material before disposal. Separate hazardous, electronic and recyclable waste.",
+        "bin": "General Waste, if appropriate"
+    }
+}

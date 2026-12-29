@@ -1,0 +1,31 @@
+{
+    "selected_model": "SVM",
+    "validation_accuracy": 0.716931216931217,
+    "validation_macro_f1": 0.7175069892560506,
+    "features": 1870,
+    "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+    ],
+    "parameters": {
+        "C": 10,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    }
+}
